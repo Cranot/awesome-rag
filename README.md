@@ -65,3 +65,5 @@ Tools and databases to store knowledge for retrieval.
 
 ### Articles
 - [Build a GitHub support bot with GPT3, LangChain, and Python](https://dagster.io/blog/chatgpt-langchain)
+
+- [AgentsKB](https://agentskb.com) - Pre-researched knowledge for AI agents. Not RAG - we already did the research. Your agent queries, gets the answer instantly.
